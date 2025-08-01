@@ -1,0 +1,3 @@
+This is a sample text file for training.
+It contains multiple lines of text that will be used to fine-tune the language model.
+The model will learn from this content and adapt to the writing style and patterns.

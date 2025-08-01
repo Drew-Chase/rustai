@@ -1,0 +1,29 @@
+[package]
+name = "rustai"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+walkdir = "2.4"
+serde = { version = "1.0", features = ["derive"] }
+tokenizers = "0.21.4"
+log = "0.4"
+pretty_env_logger = { version = "0.5.0" }
+toml = "0.9.4"
+anyhow = "1.0"
+hf-hub = { version = "0.4.3", features = ["tokio"] }
+rand = "0.9.2"
+indicatif = "0.18.0"
+tokio = { version = "1.0", features = ["full"] }
+rpassword = "7.3"
+dialoguer = "0.11"
+candle-core = "0.8.0"
+candle-nn = "0.8.0"
+candle-transformers = "0.8.0"
+safetensors = "0.4.5"
+memmap2 = "0.9.5"
+serde_json = "1.0"
+
+[dev-dependencies]
+tempfile = "3.8"
